@@ -1,0 +1,229 @@
+<title>Peppers — Privacy Policy</title>
+<style>
+  :root {
+    --ground: #FBFBF8;
+    --surface: #FFFFFF;
+    --ink: #1B241F;
+    --muted: #59665D;
+    --faint: #8A968D;
+    --accent: #2F6B4C;
+    --accent-soft: #EAF1EC;
+    --hairline: #E4E8E2;
+    --shadow: 0 1px 2px rgba(27,36,31,.04), 0 8px 30px rgba(27,36,31,.05);
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #101310;
+      --surface: #171B16;
+      --ink: #ECEFE9;
+      --muted: #A0AC9F;
+      --faint: #6F7A6F;
+      --accent: #6FC08E;
+      --accent-soft: #17251C;
+      --hairline: #262C24;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 10px 34px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme="light"] {
+    --ground: #FBFBF8; --surface: #FFFFFF; --ink: #1B241F; --muted: #59665D;
+    --faint: #8A968D; --accent: #2F6B4C; --accent-soft: #EAF1EC; --hairline: #E4E8E2;
+    --shadow: 0 1px 2px rgba(27,36,31,.04), 0 8px 30px rgba(27,36,31,.05);
+  }
+  :root[data-theme="dark"] {
+    --ground: #101310; --surface: #171B16; --ink: #ECEFE9; --muted: #A0AC9F;
+    --faint: #6F7A6F; --accent: #6FC08E; --accent-soft: #17251C; --hairline: #262C24;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 10px 34px rgba(0,0,0,.35);
+  }
+
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  .page {
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    padding: clamp(28px, 6vw, 72px) 20px 80px;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 660px; margin: 0 auto; }
+
+  /* Header */
+  .masthead { margin-bottom: 40px; }
+  .wordmark {
+    display: inline-flex; align-items: baseline; gap: .1em;
+    font-family: var(--serif); font-size: 1.7rem; font-weight: 600;
+    letter-spacing: -.01em; color: var(--ink);
+  }
+  .wordmark .dot { color: var(--accent); }
+  .eyebrow {
+    margin: 22px 0 6px; font-size: .72rem; font-weight: 600;
+    letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+  }
+  h1 {
+    font-family: var(--serif); font-weight: 600;
+    font-size: clamp(1.9rem, 5vw, 2.5rem); line-height: 1.12;
+    letter-spacing: -.02em; margin: 0 0 14px; text-wrap: balance;
+  }
+  .updated {
+    display: inline-block; font-family: var(--mono); font-size: .74rem;
+    color: var(--muted); border: 1px solid var(--hairline);
+    padding: 4px 10px; border-radius: 999px;
+  }
+
+  /* Short-version card */
+  .tldr {
+    background: var(--surface); border: 1px solid var(--hairline);
+    border-left: 3px solid var(--accent); border-radius: 12px;
+    padding: 22px 24px; margin: 34px 0 8px; box-shadow: var(--shadow);
+  }
+  .tldr h2 {
+    margin: 0 0 10px; font-size: .74rem; letter-spacing: .13em;
+    text-transform: uppercase; color: var(--accent); font-weight: 700;
+  }
+  .tldr p { margin: 0; color: var(--ink); font-size: 1.02rem; }
+  .tldr strong { font-weight: 650; }
+
+  /* Sections */
+  section { margin-top: 40px; }
+  h2.sec {
+    font-family: var(--sans); font-size: 1.16rem; font-weight: 680;
+    letter-spacing: -.01em; margin: 0 0 10px; color: var(--ink);
+    text-wrap: balance;
+  }
+  p { margin: 0 0 14px; color: var(--muted); }
+  p.lead { color: var(--ink); }
+  a { color: var(--accent); text-underline-offset: 2px; }
+
+  ul.plain { list-style: none; margin: 6px 0 16px; padding: 0; }
+  ul.plain li {
+    position: relative; padding: 9px 0 9px 26px; color: var(--muted);
+    border-top: 1px solid var(--hairline);
+  }
+  ul.plain li:first-child { border-top: none; }
+  ul.plain li::before {
+    content: ""; position: absolute; left: 4px; top: 18px;
+    width: 6px; height: 6px; border-radius: 50%; background: var(--accent);
+  }
+  ul.plain li b { color: var(--ink); font-weight: 620; }
+
+  .never { display: grid; gap: 0; margin: 6px 0 4px; }
+  .never div {
+    padding: 11px 0 11px 30px; position: relative; color: var(--ink);
+    border-top: 1px solid var(--hairline);
+  }
+  .never div:first-child { border-top: none; }
+  .never div::before {
+    content: "✕"; position: absolute; left: 4px; top: 11px;
+    color: var(--accent); font-size: .95rem; font-weight: 700;
+  }
+
+  footer {
+    margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--hairline);
+    color: var(--faint); font-size: .84rem;
+  }
+  footer p { color: var(--faint); margin: 0 0 6px; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    a { transition: color .15s ease; }
+  }
+</style>
+
+<div class="page">
+  <div class="wrap">
+    <header class="masthead">
+      <div class="wordmark">Peppers<span class="dot">.</span></div>
+      <div class="eyebrow">Privacy Policy</div>
+      <h1>Your health data never leaves your phone.</h1>
+      <span class="updated">Effective July 15, 2026</span>
+    </header>
+
+    <div class="tldr">
+      <h2>The short version</h2>
+      <p><strong>Peppers collects nothing.</strong> There is no account, no sign-up, no server, and no analytics. Everything you enter — labs, health metrics, logs, photos — stays on your device, under your control. We literally have no way to see it.</p>
+    </div>
+
+    <section>
+      <h2 class="sec">Privacy by design, not by promise</h2>
+      <p class="lead">Most apps ask you to trust that they'll handle your data responsibly. Peppers is built so that trust isn't required: there's no back end to send data to in the first place.</p>
+      <p>The app runs entirely on your iPhone. It does not create an account, does not connect to our servers (we don't operate any), and includes no third-party analytics, advertising, or tracking software. Because of this architecture, the sections below describe what happens <em>on your device</em> — not data we receive.</p>
+    </section>
+
+    <section>
+      <h2 class="sec">What Peppers stores, and where</h2>
+      <p>Information you add is saved in a private database on your device (Apple's SwiftData/Core Data). This can include:</p>
+      <ul class="plain">
+        <li><b>Lab results</b> — biomarker values you import or type in.</li>
+        <li><b>Health metrics</b> — sleep, heart rate, HRV, and activity, if you connect Apple Health.</li>
+        <li><b>Trackers</b> — symptoms, supplements, peptides, and habits you log.</li>
+        <li><b>Profile</b> — details like age, biological sex, and lifestyle answers used to tailor guidance.</li>
+        <li><b>Progress photos</b> — stored encrypted on the device and optionally locked behind Face ID.</li>
+      </ul>
+      <p>None of this is transmitted off the device by Peppers.</p>
+    </section>
+
+    <section>
+      <h2 class="sec">Apple Health</h2>
+      <p>If you choose to connect Apple Health, Peppers reads the metrics you approve so it can ground your protocol in real-world signals. That data is read and used <b>on your device only</b>. Peppers never writes it to a server and never shares it. You can revoke access at any time in the iOS Health app under Sharing → Apps.</p>
+    </section>
+
+    <section>
+      <h2 class="sec">iCloud sync (optional)</h2>
+      <p>If you turn on iCloud sync, your Peppers data is synced through <b>your own private iCloud account</b> using Apple's CloudKit, so it can appear across your devices. This uses Apple's infrastructure, governed by Apple's privacy terms — <b>the developer of Peppers cannot access it</b>. Sync is off unless you enable it, and you can turn it off whenever you like.</p>
+    </section>
+
+    <section>
+      <h2 class="sec">Lab documents and photos</h2>
+      <p>When you import a lab PDF or photo, Peppers reads it using Apple's on-device text recognition (Vision). The file and the values it finds are processed and stored locally. Nothing is uploaded for parsing — it all happens on your phone.</p>
+    </section>
+
+    <section>
+      <h2 class="sec">Purchases</h2>
+      <p>Optional subscriptions are handled entirely by Apple through the App Store (StoreKit). Peppers never sees or stores your payment details. Apple's handling of purchase information is covered by <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple's Privacy Policy</a>.</p>
+    </section>
+
+    <section>
+      <h2 class="sec">Notifications</h2>
+      <p>Any reminders — retest nudges, lab-prep alerts — are scheduled as <b>local notifications</b> on your device. They are not sent from a server and involve no external service.</p>
+    </section>
+
+    <section>
+      <h2 class="sec">What we never do</h2>
+      <div class="never">
+        <div>Sell or rent your information</div>
+        <div>Share your data with advertisers or data brokers</div>
+        <div>Embed third-party analytics, ad, or tracking SDKs</div>
+        <div>Require an email, phone number, or account to use the app</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="sec">Your controls</h2>
+      <p>You hold all the data, so you can clear it directly. In <b>Settings → Manage data</b> you can back up or permanently delete everything. Deleting the app from your iPhone also removes its local database. If iCloud sync was enabled, removing the data from your iCloud account clears the synced copy.</p>
+    </section>
+
+    <section>
+      <h2 class="sec">Children</h2>
+      <p>Peppers is intended for adults and is not directed to children. It is rated for mature audiences and should not be used by anyone under the age required by its App Store rating.</p>
+    </section>
+
+    <section>
+      <h2 class="sec">Changes to this policy</h2>
+      <p>If the app's data practices ever change — for example, if a feature that transmits data is added — this policy will be updated and the effective date above revised before that feature ships. Material changes will be reflected in the app.</p>
+    </section>
+
+    <section>
+      <h2 class="sec">Contact</h2>
+      <p>Because Peppers keeps no account and holds no data about you, there's nothing on our side to look up, correct, or delete on your behalf — it all lives on your device, where you control it. Questions about this policy can be directed through the app's page on the App Store.</p>
+    </section>
+
+    <footer>
+      <p>Peppers — privacy-first longevity, on your device.</p>
+      <p>Effective July 15, 2026. This policy describes the app's privacy practices and is not medical advice; Peppers is an educational tool and not a substitute for professional care.</p>
+    </footer>
+  </div>
+</div>
